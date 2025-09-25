@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">GestionCamara</string>
+    <!-- Menu Lector -->
+    <string name="titulol">Lector de Barra y QR</string>
+    <string name="escanear">Escanear</string>
+    <string name="res">Código leído</string>
+    <string name="descripcion">Captura descripción</string>
+    <string name="extra1">Campo Extra 1</string>
+    <string name="extra2">Campo Extra 2</string>
+    <string name="capturar">Capturar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="buscar">Buscar</string>
+
+    <!-- Menu Foto -->
+    <string name="titulo2">Tomar fotografía</string>
+    <string name="foto">Tomar fotografía</string>
+    <string name="todo">TODO</string>
+    <string name="guardar">Guardar Foto</string>
+
+    <string name="titulo">Gestión de cámara</string>
+    <string name="menul">Lector Barras/QR</string>
+    <string name="menu2">Tomar foto</string>
+
+    <string name="proveedor">Proveedor</string>
+    <string name="ubicacion">Ubicación</string>
+
+</resources>
